@@ -24,7 +24,7 @@
 
 Hi there! I'm **Trần Hữu Nhật** (`Huunhat123`), an Information Technology student at **Posts and Telecommunications Institute of Technology (PTIT)**. I love designing clean backend architectures, building responsive web interfaces, and automating deployments with modern DevOps practices.
 
-- 🎓 **Education:** IT Student at **PTIT** (`KS24-CNTT1` / `D24TXCN08-B`)
+- 🎓 **Education:** IT Student at **PTIT** 
 - 💻 **Core Focus:** **Java / Spring Boot** backend services, **React / TypeScript** frontends, **Docker & CI/CD** automation
 - 🤖 **Also Exploring:** **Python**, Machine Learning & MLOps pipelines for intelligent web systems
 - 🚀 **Mindset:** Clean architecture, maintainable code, and end-to-end delivery from database schema to containerized deployment
