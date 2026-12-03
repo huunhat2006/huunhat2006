@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=180&section=header&text=Tran%20Huu%20Nhat&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=IT%20Student%20%40%20PTIT%20%7C%20Full-Stack%20%26%20DevOps%20Enthusiast&descAlignY=58&descSize=18" width="100%" alt="Tran Huu Nhat Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=180&section=header&text=Tran%20Huu%20Nhat&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=IT%20Student%20%40%20PTIT%20%7C%20Full-Stack%20%2F%20DevOps%20%2F%20AI&descAlignY=57&descSize=18" width="100%" alt="Tran Huu Nhat Header Banner" />
 
 <!-- Typing Subtitle -->
 <a href="https://github.com/huunhat2006">
@@ -24,7 +24,7 @@
 
 Hi there! I'm **Trần Hữu Nhật** (`Huunhat123`), an Information Technology student at **Posts and Telecommunications Institute of Technology (PTIT)**. I love designing clean backend architectures, building responsive web interfaces, and automating deployments with modern DevOps practices.
 
-- 🎓 **Education:** IT Student at **PTIT** 
+- 🎓 **Education:** IT Student at **PTIT**
 - 💻 **Core Focus:** **Java / Spring Boot** backend services, **React / TypeScript** frontends, **Docker & CI/CD** automation
 - 🤖 **Also Exploring:** **Python**, Machine Learning & MLOps pipelines for intelligent web systems
 - 🚀 **Mindset:** Clean architecture, maintainable code, and end-to-end delivery from database schema to containerized deployment
